@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "playwright": {
+      "command": "npx",
+      "args": ["-y", "@playwright/mcp@0.0.85"]
+    },
+    "git": {
+      "command": "uvx",
+      "args": ["mcp-server-git==2026.11.11"]
+    }
+  }
+}
