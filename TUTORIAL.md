@@ -1,8 +1,8 @@
-# 🎓 Customer Backend APIs — From Zero to Advanced TypeScript API Automation
+# 🎓 API Test Mastery — From Zero to Advanced TypeScript API Automation
 
-A project-based course built around **this repository**. It starts with "what is programming?" and ends with you able to design, write, debug, maintain and extend the Playwright + TypeScript API test suite, and run it in CI.
+A project-based course built around a realistic API test suite for an **example mobile-wallet backend** (a fictional service). It starts with "what is programming?" and ends with you able to design, write, debug, maintain and extend the Playwright + TypeScript API test suite, and run it in CI.
 
-> Every project-specific statement in the course was checked against the source code (Playwright 1.59.1, 527 tests in 23 spec files, GitLab CI).
+> The example suite uses Playwright 1.59.1, has 527 tests in 23 spec files and runs on GitLab CI. Hosts and URLs such as `api-stage.example.com` are placeholders, and links to `src/...` files refer to that example suite, which is not included in this repository.
 > Markers used throughout: **✅ Implemented** · **🟡 Partial** · **💡 Recommended (not in the repo yet)**.
 
 ---
@@ -42,7 +42,7 @@ A project-based course built around **this repository**. It starts with "what is
 ## ✅ Prerequisites
 - A computer (macOS, Linux or Windows with Git Bash/WSL).
 - Willingness to type and run code. **No programming knowledge required.**
-- For running tests against staging: access to the company GitLab and a network route to the staging API (VPN / hosts entry). See [Module 00](docs/tutorial/00-welcome.md#lesson-05--set-up-your-computer).
+- To run tests for real: Node.js 20+ and an API to point them at (your own staging environment, or a local mock server from [Module 15](docs/tutorial/15-mocking-and-test-doubles.md)). See [Module 00](docs/tutorial/00-welcome.md#lesson-05--set-up-your-computer).
 
 ---
 
@@ -146,7 +146,7 @@ By the end you will be able to:
 
 ---
 
-## 🔎 Quick facts about the repository (verified)
+## 🔎 Quick facts about the example test suite
 
 | Item | Value |
 |---|---|
@@ -158,4 +158,4 @@ By the end you will be able to:
 | Config | `src/config/environments/staging.json` (+ `TEST_ENV`, `CONFIG_PATH`, `VERBOSE`, `API_CALL_DELAY_MS`, `DELETE_LOCK_USERS`) |
 | Not present | type-check step, linter, schema library, DB access, performance tests |
 
-Existing team docs: [README.md](README.md) (setup and usage) and [TESTING_GUIDE.md](TESTING_GUIDE.md) (conventions). This course explains the *why* and *how* behind them.
+Back to the [README](README.md) for an overview of this repository.
